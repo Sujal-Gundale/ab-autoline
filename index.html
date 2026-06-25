@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AB Autoline | Premium Car Care & Auto Service Studio</title>
+  <meta name="description" content="Premium car care and auto solutions under one roof. From denting & painting to Paint Protection Film (PPF), ceramic coating, repairs, and professional car detailing.">
+  <meta name="keywords" content="car care, auto service, denting, painting, PPF, ceramic coating, car detailing, car repair, scratch removal, interior cleaning, AB Autoline">
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Favicon placeholder or styling -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚘</text></svg>">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="#home" class="logo" id="nav-logo">
+        <span class="logo-accent">AB</span><span class="logo-divider"></span><span class="logo-brand">AUTOLINE</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#why-choose-us">Why Choose Us</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="tel:+918262047558" class="nav-phone" id="header-phone-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>+91 82620 47558</span>
+        </a>
+        <a href="#home" class="btn btn-primary btn-sm" id="nav-cta-btn">Book Now</a>
+        <button class="nav-toggle" id="nav-toggle-btn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tagline">Premium Car Care Studio</div>
+        <h1>Premium Car Care & Auto Solutions Under One Roof</h1>
+        <p class="subheadline">From Denting & Painting to <span id="hero-dynamic-text">Paint Protection Film (PPF)</span> – We Keep Your Car Looking Brand New.</p>
+        
+        <div class="hero-cta">
+          <a href="#home" class="btn btn-primary" id="hero-btn-book">Book Appointment</a>
+          <a href="tel:+918262047558" class="btn btn-secondary" id="hero-btn-call">Call Now</a>
+        </div>
+        
+        <!-- Hero Appointment Form -->
+        <div class="hero-form-card" id="appointment-form-container">
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            Book Your Service Slot
+          </h3>
+          <form id="hero-appointment-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="form-name">Full Name *</label>
+                <input type="text" id="form-name" class="form-control" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="form-phone">Phone Number *</label>
+                <input type="tel" id="form-phone" class="form-control" placeholder="8262047558" required>
+              </div>
+              <div class="form-group">
+                <label for="form-service">Required Service *</label>
+                <select id="form-service" class="form-control" required>
+                  <option value="" disabled selected>Select a Service</option>
+                  <option value="Denting & Painting">Denting & Painting</option>
+                  <option value="Paint Protection Film (PPF)">Paint Protection Film (PPF)</option>
+                  <option value="Ceramic Coating">Ceramic Coating</option>
+                  <option value="Car Detailing">Car Detailing</option>
+                  <option value="Car Repair & Maintenance">Car Repair & Maintenance</option>
+                  <option value="Scratch Removal">Scratch Removal</option>
+                  <option value="Interior Cleaning">Interior Cleaning</option>
+                  <option value="Car Polishing">Car Polishing</option>
+                  <option value="Windshield Treatment">Windshield Treatment</option>
+                  <option value="Engine Cleaning">Engine Cleaning</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="form-date">Preferred Date *</label>
+                <input type="date" id="form-date" class="form-control" required>
+              </div>
+              <div class="form-group full-width" style="margin-top: 4px;">
+                <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Submit Appointment Request</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      
+      <div class="hero-image-wrapper">
+        <img src="assets/hero-car.png" alt="Premium luxury sedan in AB Autoline studio" class="hero-img" id="hero-main-img" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="trust-bar">
+    <div class="trust-marquee-container">
+      <div class="trust-marquee-track" id="trust-bar-list">
+        <!-- Set 1 -->
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Experienced Technicians
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Genuine Products
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Modern Equipment
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Transparent Pricing
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Customer Satisfaction
+        </div>
+        <!-- Set 2 (Duplicate for loop) -->
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Experienced Technicians
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Genuine Products
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Modern Equipment
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Transparent Pricing
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          Customer Satisfaction
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About AB Autoline -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-img-wrapper">
+        <img src="assets/about-studio.jpg" alt="Detailing team working on vehicle" class="about-img" id="about-main-img" loading="lazy">
+        <div class="about-badge" id="about-years-badge">
+          <div class="years">10+</div>
+          <div class="text">Years of Excellence</div>
+        </div>
+      </div>
+      
+      <div class="about-content">
+        <span class="about-title-tag">About Our Studio</span>
+        <h2>About AB Autoline</h2>
+        <p class="intro">AB Autoline is a complete automotive care destination offering premium detailing, protection, repair, and restoration services. Our skilled professionals use industry-leading tools and products to deliver exceptional results for every vehicle.</p>
+        
+        <!-- Statistics Grid -->
+        <div class="about-stats" id="about-stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">5000+</div>
+            <div class="stat-label">Cars Serviced</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Customer Satisfaction</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">1000+</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section section-bg services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Premium Services</h2>
+        <p>Explore our wide range of professional car care and auto solutions designed to keep your vehicle looking brand new.</p>
+      </div>
+      
+      <div class="services-grid" id="services-container">
+        
+        <!-- Card 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <h3>Denting & Painting</h3>
+          <p>Professional body repair and factory-finish paint restoration.</p>
+          <a href="#home" class="service-action" data-service="Denting & Painting">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+          </div>
+          <h3>Paint Protection Film (PPF)</h3>
+          <p>Premium protection against scratches, stone chips, and environmental damage.</p>
+          <a href="#home" class="service-action" data-service="Paint Protection Film (PPF)">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+          </div>
+          <h3>Ceramic Coating</h3>
+          <p>Long-lasting shine and advanced paint protection.</p>
+          <a href="#home" class="service-action" data-service="Ceramic Coating">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>Car Detailing</h3>
+          <p>Deep interior and exterior cleaning with premium finishing.</p>
+          <a href="#home" class="service-action" data-service="Car Detailing">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          <h3>Car Repair & Maintenance</h3>
+          <p>Reliable repair solutions for all vehicle types.</p>
+          <a href="#home" class="service-action" data-service="Car Repair & Maintenance">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
+          </div>
+          <h3>Scratch Removal</h3>
+          <p>Restore paint quality and eliminate surface imperfections.</p>
+          <a href="#home" class="service-action" data-service="Scratch Removal">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"></path></svg>
+          </div>
+          <h3>Interior Cleaning</h3>
+          <p>Complete cabin sanitization and detailing.</p>
+          <a href="#home" class="service-action" data-service="Interior Cleaning">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          </div>
+          <h3>Car Polishing</h3>
+          <p>Enhance gloss and restore showroom appearance.</p>
+          <a href="#home" class="service-action" data-service="Car Polishing">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22V2h20v20L12 17l-10 5z"></path></svg>
+          </div>
+          <h3>Windshield Treatment</h3>
+          <p>Improve visibility and protection.</p>
+          <a href="#home" class="service-action" data-service="Windshield Treatment">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
+          </div>
+          <h3>Engine Cleaning</h3>
+          <p>Safe and professional engine bay cleaning.</p>
+          <a href="#home" class="service-action" data-service="Engine Cleaning">
+            Book Now 
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 5"></polyline></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>Before & After Gallery</h2>
+        <p>Witness the dramatic transformation of vehicles serviced at our premium detailing studio.</p>
+      </div>
+      
+      <!-- Loaded dynamically via app.js -->
+      <div class="gallery-grid" id="gallery-container">
+        <!-- Rendered items go here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="section section-bg why-choose-us" id="why-choose-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose AB Autoline</h2>
+        <p>We pride ourselves on offering top-tier services driven by expertise, premium products, and transparent relations.</p>
+      </div>
+      
+      <div class="why-grid" id="why-choose-us-grid">
+        <!-- Experts -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <h3>Certified Experts</h3>
+          <p>Highly trained automotive professionals who handle your vehicle with utmost precision.</p>
+        </div>
+        
+        <!-- Materials -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>Premium Materials</h3>
+          <p>Only trusted brands and industry-leading products are used on your vehicle.</p>
+        </div>
+        
+        <!-- Equipment -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          <h3>Latest Equipment</h3>
+          <p>Modern tools and high-precision machinery for accurate, factory-finish results.</p>
+        </div>
+        
+        <!-- Approach -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"></path></svg>
+          </div>
+          <h3>Customer First Approach</h3>
+          <p>Transparent communication, clear pricing, and ultimate quality guarantee.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Simple Process</h2>
+        <p>Here is how we ensure your vehicle undergoes the perfect restoration and treatment.</p>
+      </div>
+      
+      <div class="process-grid" id="process-grid-container">
+        <!-- Desktop separator line -->
+        <div class="process-line"></div>
+        
+        <!-- Step 1 -->
+        <div class="process-card">
+          <div class="process-step">1</div>
+          <h3>Book Appointment</h3>
+          <p>Schedule online or call our front desk to lock in a time slot.</p>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="process-card">
+          <div class="process-step">2</div>
+          <h3>Vehicle Inspection</h3>
+          <p>Our experts perform a details-oriented diagnostic assessment.</p>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="process-card">
+          <div class="process-step">3</div>
+          <h3>Service Execution</h3>
+          <p>Precision service delivery using certified auto tools.</p>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="process-card">
+          <div class="process-step">4</div>
+          <h3>Quality Check</h3>
+          <p>Rigorous multi-point testing to guarantee pristine standards.</p>
+        </div>
+        
+        <!-- Step 5 -->
+        <div class="process-card">
+          <div class="process-step">5</div>
+          <h3>Vehicle Delivery</h3>
+          <p>Your vehicle is returned looking brand new and ready to roll.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section section-bg testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2>Customer Testimonials</h2>
+        <p>Read review feedback from car owners who trust AB Autoline with their vehicles.</p>
+      </div>
+      
+      <div class="testimonials-grid" id="testimonials-container">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Excellent ceramic coating service. My car looks brand new. The paint has a mirror finish and water just slides off. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RG</div>
+            <div class="author-info">
+              <h4>Rajesh Gupta</h4>
+              <span>BMW 5 Series Owner</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Professional team and transparent pricing. Took my SUV for Paint Protection Film (PPF) and general detailing. The execution is flawless."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AS</div>
+            <div class="author-info">
+              <h4>Amit Sharma</h4>
+              <span>Audi Q7 Owner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+        <p>Got questions about our services? Find answers to our most common inquiries below.</p>
+      </div>
+      
+      <div class="faq-list" id="faq-accordions">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does ceramic coating last?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Our premium ceramic coatings generally last between 2 to 5 years, depending on the specific package chosen and how the vehicle is washed and maintained. We offer full warranty coverage and periodic maintenance checkups for our coatings.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            What is PPF?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Paint Protection Film (PPF) is a clear, polyurethane film applied directly to your car's exterior paint. It acts as an armor shielding the paint against stone chips, minor road scratches, bug splatters, bird droppings, and UV damage.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            How much time does denting and painting take?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Minor denting and painting repairs can be executed in 24 to 48 hours. For extensive body repairs or multi-panel paint restoration, it can take 3 to 5 working days to ensure a flawless, factory-grade finish and complete paint curing.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Do you provide warranty?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, we provide official warranties across all our Paint Protection Films (PPF) and Ceramic Coatings, ranging from 3 to 10 years depending on the selected brand and product line. Our service warranties cover peeling, bubbling, and cracking.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            How can I book an appointment?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <p>You can book an appointment directly through our online form inside the Hero section of this website, call us directly at +91 82620 47558, or send us a message on WhatsApp. We will confirm your preferred time slot within an hour.</p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-bg contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="contact-block">
+          <h2>Get in Touch with AB Autoline</h2>
+          <p>Have inquiries or want a free inspection? Visit our studio or contact us via phone, WhatsApp, or email.</p>
+        </div>
+        
+        <div class="contact-block">
+          <!-- Phone -->
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Phone Number</h4>
+              <p><a href="tel:+918262047558">+91 82620 47558</a></p>
+            </div>
+          </div>
+          
+          <!-- Email -->
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Email Address</h4>
+              <p><a href="mailto:info@abautoline.com">info@abautoline.com</a></p>
+            </div>
+          </div>
+          
+          <!-- Address -->
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Workshop Address</h4>
+              <p>Nagar road, opp. to Eicher workshop &amp; Parellel, opp. to Newaskar HP Pump, Wagholi, Pune, Maharashtra 412207</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-actions">
+          <a href="tel:+918262047558" class="btn btn-primary" id="contact-btn-call">Call Now</a>
+          <a href="https://wa.me/918262047558?text=Hi%20AB%20Autoline,%20I%20would%20like%20to%20inquire%20about%20a%20car%20service." target="_blank" rel="noopener" class="btn btn-outline" id="contact-btn-whatsapp" style="border-color:#25d366; color:#25d366;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp Us
+          </a>
+          <a href="https://maps.google.com/?q=Nagar+road,+opp.+to+Eicher+workshop+%26+Parellel,+opp.+to+Newaskar+HP+Pump,+Wagholi,+Pune,+Maharashtra+412207" target="_blank" rel="noopener" class="btn btn-secondary" id="contact-btn-directions">Get Directions</a>
+        </div>
+      </div>
+      
+      <!-- Google Maps Integration -->
+      <div class="map-wrapper" id="google-maps-container">
+        <iframe src="https://maps.google.com/maps?q=Nagar%20road,%20opp.%20to%20Eicher%20workshop%20%26%20Parellel,%20opp.%20to%20Newaskar%20HP%20Pump,%20Wagholi,%20Pune,%20Maharashtra%20412207&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="AB Autoline Workshop Location Map"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo" id="footer-brand-logo" style="display: inline-block;">
+          <img src="assets/logo.png" alt="AB Detailing Studio Logo" style="height: 48px; width: auto; object-fit: contain; filter: brightness(0) invert(1);" loading="lazy">
+        </a>
+        <p class="footer-desc">AB Autoline is a complete automotive care destination offering premium detailing, protection, repair, and restoration services. We combine industry-leading tech with certified expertise.</p>
+        <div class="footer-socials" id="footer-social-icons">
+          <a href="#" class="social-btn" aria-label="Facebook">F</a>
+          <a href="#" class="social-btn" aria-label="Instagram">I</a>
+          <a href="#" class="social-btn" aria-label="YouTube">Y</a>
+          <a href="#" class="social-btn" aria-label="Twitter">X</a>
+        </div>
+      </div>
+      
+      <div class="footer-nav">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links" id="footer-quick-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#why-choose-us">Why Choose Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li style="margin-top: 10px;"><a href="admin.html" style="color: var(--accent-primary); font-weight: 600;">Admin Dashboard</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h4 class="footer-title">Contact Info</h4>
+        <div class="footer-contact-list" id="footer-contact-details">
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+91 82620 47558</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>info@abautoline.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Nagar road, opp. to Eicher workshop &amp; Parellel, opp. to Newaskar HP Pump, Wagholi, Pune, MH - 412207</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom" id="footer-copyright-container">
+      <p>&copy; 2026 AB Autoline. All Rights Reserved.</p>
+      <p>Premium Car Care &amp; Auto Studio</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/918262047558?text=Hi%20AB%20Autoline,%20I'd%20like%20to%20book%20an%20appointment." class="whatsapp-float" target="_blank" rel="noopener" id="whatsapp-floating-btn" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+
+  <!-- Booking Alert Overlay Modal -->
+  <div class="alert-overlay" id="alert-modal">
+    <div class="alert-card">
+      <div class="alert-icon success" id="alert-card-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <h4 id="alert-title">Request Submitted</h4>
+      <p id="alert-message">Thank you. Your appointment request has been submitted successfully. We will get in touch with you shortly.</p>
+      <button class="btn btn-primary" id="alert-close-btn" style="padding: 8px 24px; min-width: 100px;">OK</button>
+    </div>
+  </div>
+
+  <!-- AI Chatbot Widget -->
+  <div class="chat-widget" id="ai-chat-widget">
+    <div class="chat-header">
+      <div class="chat-agent-info">
+        <div class="chat-avatar">AI</div>
+        <div>
+          <h4>AB Autoline Assistant</h4>
+          <span class="chat-status">Online</span>
+        </div>
+      </div>
+      <button class="chat-close-btn" id="chat-close-btn" aria-label="Close Chat">&times;</button>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <!-- Chat bubbles loaded dynamically via app.js -->
+    </div>
+    <div class="chat-quick-options" id="chat-quick-options">
+      <button class="chat-opt-btn" data-action="book">📅 Book Appointment</button>
+      <button class="chat-opt-btn" data-action="ppf">🛡️ What is PPF?</button>
+      <button class="chat-opt-btn" data-action="ceramic">✨ Ceramic Coating</button>
+      <button class="chat-opt-btn" data-action="location">📍 Location</button>
+    </div>
+    <form class="chat-input-area" id="chat-input-form">
+      <input type="text" id="chat-user-input" placeholder="Type a message..." aria-label="Type message">
+      <button type="submit" class="chat-send-btn" aria-label="Send">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- AI Chatbot Toggle Button -->
+  <button class="chat-toggle" id="ai-chat-toggle" aria-label="Open AI Assistant">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  </button>
+
+  <!-- Client-side Logic Script -->
+  <script src="js/app.js"></script>
+</body>
+</html>

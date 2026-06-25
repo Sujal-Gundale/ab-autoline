@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AB Autoline | Admin Panel</title>
+  <meta name="description" content="Administration Panel for AB Autoline Car Care Studio.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="admin-body">
+
+  <!-- Password Authentication Screen Overlay -->
+  <div class="auth-overlay" id="auth-screen">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1>AB Autoline Dashboard</h1>
+        <p>Enter administrative password to proceed</p>
+      </div>
+      <div class="auth-error" id="auth-error-msg">Incorrect password. Please try again.</div>
+      <form id="admin-auth-form">
+        <div class="form-group" style="margin-bottom: 16px;">
+          <label for="admin-password">Password</label>
+          <input type="password" id="admin-password" class="form-control" placeholder="••••••••" required autofocus>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Unlock Dashboard</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Panel Header -->
+  <header class="admin-header">
+    <div class="container admin-nav">
+      <div class="admin-logo" style="display: flex; align-items: center; gap: 12px;">
+        <img src="assets/logo.png" alt="AB Detailing Studio Logo" style="height: 32px; width: auto; filter: brightness(0) invert(1); object-fit: contain;">
+        <span>Admin Panel</span>
+      </div>
+      <button class="admin-logout" id="logout-btn">Log Out</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="container">
+      
+      <!-- Stats Ribbon -->
+      <section class="admin-stats-ribbon">
+        <!-- Stat 1 -->
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon primary">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          </div>
+          <div class="admin-stat-info">
+            <h3 id="stat-total-bookings">0</h3>
+            <p>Total Bookings</p>
+          </div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon warning">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div class="admin-stat-info">
+            <h3 id="stat-pending-bookings">0</h3>
+            <p>Pending Review</p>
+          </div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon success">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          </div>
+          <div class="admin-stat-info">
+            <h3 id="stat-gallery-photos">0</h3>
+            <p>Gallery Photos</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Navigation Tabs -->
+      <nav class="admin-tabs">
+        <button class="admin-tab-btn active" data-tab="appointments">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          Appointments
+        </button>
+        <button class="admin-tab-btn" data-tab="gallery">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          Gallery Manager
+        </button>
+      </nav>
+
+      <!-- Panel 1: Appointments List -->
+      <div class="admin-tab-content active" id="tab-appointments">
+        <div class="admin-card">
+          <div class="admin-card-header">
+            <h2>Customer Bookings</h2>
+            <button class="btn btn-secondary btn-sm" id="export-bookings-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Export CSV
+            </button>
+          </div>
+          <div class="admin-card-body">
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Customer Name</th>
+                    <th>Phone Number</th>
+                    <th>Requested Service</th>
+                    <th>Preferred Date</th>
+                    <th>Status</th>
+                    <th style="width: 80px; text-align: center;">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="appointments-tbody">
+                  <!-- Loaded dynamically via admin.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Gallery Upload Manager -->
+      <div class="admin-tab-content" id="tab-gallery">
+        <div class="gallery-manager-grid">
+          
+          <!-- Column A: Upload form -->
+          <div class="gallery-form">
+            <h3>Add Before & After Image</h3>
+            <p style="color: var(--text-light); font-size: 0.85rem; margin-bottom: 8px;">Upload a combined before-and-after photo to display in the main client gallery.</p>
+            
+            <form id="gallery-upload-form">
+              <div class="form-group" style="margin-bottom: 16px;">
+                <label for="gallery-title">Project Title *</label>
+                <input type="text" id="gallery-title" class="form-control" placeholder="e.g. Audi A4 Polishing" required>
+              </div>
+
+              <!-- Upload File Option -->
+              <div class="form-group" style="margin-bottom: 16px;">
+                <label>Select Photo File *</label>
+                <div class="file-upload-wrapper">
+                  <button type="button" class="file-upload-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                    Choose Image File
+                  </button>
+                  <input type="file" id="gallery-file-input" accept="image/*">
+                </div>
+                <div style="font-size: 0.75rem; color: var(--text-light); margin-top: 4px;" id="file-name-label">No file selected</div>
+              </div>
+
+              <!-- Image URL alternative option -->
+              <div class="form-group" style="margin-bottom: 16px;">
+                <label for="gallery-url-input">Or Enter Image URL</label>
+                <input type="url" id="gallery-url-input" class="form-control" placeholder="https://example.com/photo.jpg">
+              </div>
+
+              <!-- Upload Image Preview Box -->
+              <div class="form-group" style="margin-bottom: 16px;">
+                <label>Preview</label>
+                <div class="image-preview-box" id="upload-preview-container">
+                  <p>Image preview will load here</p>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Add to Public Gallery</button>
+            </form>
+          </div>
+
+          <!-- Column B: Current List and Deletions -->
+          <div class="admin-card">
+            <div class="admin-card-header">
+              <h2>Current Gallery Items</h2>
+            </div>
+            <div class="admin-card-body">
+              <div class="admin-gallery-grid" id="admin-gallery-items-container">
+                <!-- Loaded dynamically via admin.js -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
